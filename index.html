@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050505" />
+    <meta
+      name="description"
+      content="LEDwell — Premium architectural lighting."
+    />
+    <title>LEDwell — website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button class="menu-trigger" id="menuOpen" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a class="wordmark" href="#home" aria-label="LEDwell home">
+        <img src="assets/ledwell-logo.webp" alt="LEDwell" class="brand-logo" />
+      </a>
+      <form class="search" id="searchForm">
+        <button aria-label="Search" type="submit">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 5 5"></path>
+          </svg></button
+        ><input
+          id="searchInput"
+          type="search"
+          placeholder="Search for products..."
+        />
+      </form>
+    </header>
+
+    <main>
+      
+<section class="hero" id="home" aria-label="Featured lighting">
+
+    <div class="hero-slider" id="heroSlider">
+
+        <!-- Slide 1: SPOT ON -->
+        <div class="hero-slide spot-slide">
+            <div class="hero-copy">
+                <h1>SPOT ON</h1>
+                <p class="hero-sub">
+                    Premium<br>
+                    Architectural Lights
+                </p>
+            </div>
+
+            <div class="hero-product"></div>
+        </div>
+
+        <!-- Slide 2: IBRO -->
+        <div class="hero-slide banner-slide">
+            <img src="assets/hero-ibro.webp"
+                 alt="IBRO - Small in Size, Grand in Illumination!"
+                 draggable="false">
+        </div>
+
+        <!-- Slide 3: SCAPELIGHT -->
+        <div class="hero-slide banner-slide">
+            <img src="assets/hero-scapelight.webp"
+                 alt="SCAPELIGHT - Premium Lights For Your Landscape"
+                 draggable="false">
+        </div>
+
+        <!-- Slide 4: ORCHID -->
+        <div class="hero-slide banner-slide">
+            <img src="assets/hero-orchid.webp"
+                 alt="ORCHID - Most Versatile COB Wall Washer"
+                 draggable="false">
+        </div>
+
+    </div>
+
+    <!-- Previous button -->
+    <button class="slide-arrow prev"
+            id="prevSlide"
+            aria-label="Previous slide">
+        &#10094;
+    </button>
+
+    <!-- Next button -->
+    <button class="slide-arrow next"
+            id="nextSlide"
+            aria-label="Next slide">
+        &#10095;
+    </button>
+
+    <!-- Slide indicators -->
+    <div class="hero-dots" id="heroDots">
+        <button class="active" aria-label="SPOT ON"></button>
+        <button aria-label="IBRO"></button>
+        <button aria-label="SCAPELIGHT"></button>
+        <button aria-label="ORCHID"></button>
+    </div>
+
+</section>
+
+
+      <section class="about-intro" id="about">
+        <div class="track-strip" aria-hidden="true"></div>
+        <div class="about-copy">
+          <p>
+            At LEDwell, we strive to illuminate social, urban, work, and living
+            spaces with perfect precision. Our mission is to seamlessly
+            integrate lighting systems into the architectural context, enriching
+            the natural elegance of each environment and revolutionizing our
+            experience and engagement within these spaces.
+          </p>
+          <a href="#smart">Know more about the company <span>→</span></a>
+        </div>
+        <div class="hanging-light" aria-hidden="true"></div>
+      </section>
+
+      <section
+        class="collections"
+        id="collections"
+        aria-label="Lighting categories"
+      >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path
+              d="M15 48h150M75 38h30v15H75zM82 53 55 112m43-59 27 59"
+            /></svg
+          ><span>COB LIGHTS</span></a
+        >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path
+              d="M35 58h110M48 48v20m16-25v30m16-35v40m16-40v40m16-35v30m16-25v20"
+            /></svg
+          ><span>GENERAL LIGHTS</span></a
+        >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path d="M15 48h150M90 48v44m-7 0h14l-4 19h-6z" /></svg
+          ><span>HANGING LIGHTS</span></a
+        >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path
+              d="M20 86h140M90 30v56m-9-69h18v13H81zM75 24l-8-8m38 8 8-8"
+            /></svg
+          ><span>OUTDOOR LIGHTS</span></a
+        >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path
+              d="M25 60h130M80 48q10-20 20 0v24q-10 20-20 0zM100 60h28"
+            /></svg
+          ><span>MIRROR LIGHTS</span></a
+        >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path d="M15 62h150M80 34h20v38H80zM76 72l-8 12m36-12 8 12" /></svg
+          ><span>PROFILES</span></a
+        >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path
+              d="M50 70c-25-2-28-30-7-38 20-8 40 8 31 27-7 14-24 10-23 0 1-8 12-10 16-4m8 15c17 28 36 29 54 18"
+            /></svg
+          ><span>STRIP LIGHTS</span></a
+        >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path
+              d="M15 55h150M75 55h30l-4 10H79zM82 65l-20 45m36-45 20 45"
+            /></svg
+          ><span>SURFACE LIGHTS</span></a
+        >
+        <a class="collection-tile" href="#smart"
+          ><svg viewBox="0 0 180 120">
+            <path d="M20 54h140M80 54h20v8H80zM90 62l-25 35m25-35 25 35" /></svg
+          ><span>TRACK LIGHTS</span></a
+        >
+        <a class="collection-tile series-tile" href="#nxt"
+          ><span class="series-mark">NXT</span><small>Premium Series</small></a
+        >
+      </section>
+
+      <section class="smart" id="smart">
+        <div class="smart-copy">
+          <p class="eyebrow dark">LIGHTING, REIMAGINED</p>
+          <h2>EMBRACE THE FUTURE<br />WITH SMART LED LIGHTING</h2>
+          <p>
+            Technology that is constantly evolving, LEDwell brings you Premium
+            Architectural Lighting systems. Driven by the idea of creative
+            uniqueness and cutting-edge technological innovation. LEDwell
+            products are epitome of trendiness, offering a wide range of
+            lighting solutions to cater to your individual and huge scale
+            architectural projects.
+          </p>
+          <a href="#nxt" class="dark-link"
+            >Experience The Brighter Side of Life <span>→</span></a
+          >
+        </div>
+        <div
+          class="smart-image"
+          role="img"
+          aria-label="Premium LED spotlight held in hand"
+        ></div>
+      </section>
+
+      <section
+        class="architecture"
+        aria-label="Architectural lighting in a modern home"
+      >
+        <div class="architecture-image"></div>
+        <div class="hotspot h1">+</div>
+        <div class="hotspot h2">+</div>
+        <div class="hotspot h3">+</div>
+        <div class="hotspot h4">+</div>
+        <div class="hotspot h5">+</div>
+        <div class="architecture-caption">
+          <span>LIGHT THAT SHAPES SPACES</span>
+          <h2>Designed to make<br />every moment brighter.</h2>
+        </div>
+      </section>
+
+      <section class="nxt" id="nxt">
+        <p>NXT Premium Architectural Lights</p>
+        <a href="#collections">DISCOVER THE NXT SERIES <span>↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="footer-inner">
+        <div class="footer-upper">
+          <section class="footer-newsletter" aria-labelledby="newsletter-title">
+            <h2 id="newsletter-title">Stay in touch.</h2>
+            <p>
+              Subscribe to get updates on new<br class="footer-break" />
+              &amp; upcoming products and events.
+            </p>
+            <form id="newsletterForm" class="newsletter-form">
+              <input
+                type="email"
+                id="newsletterEmail"
+                aria-label="Email address"
+                autocomplete="email"
+                required
+              />
+              <button type="submit" aria-label="Subscribe">&#8594;</button>
+            </form>
+            <p
+              id="newsletterStatus"
+              class="newsletter-status"
+              role="status"
+            ></p>
+          </section>
+          <nav class="footer-series" aria-label="Product and brochure links">
+            <a href="#collections">Ledwell Series</a>
+            <a href="#nxt">NXT Premium Series</a>
+            <a
+              href="mailto:info@ledwell.in?subject=Ledwell%20Brochure%20Request"
+              >Download Ledwell Brochure</a
+            >
+            <a href="mailto:info@ledwell.in?subject=NXT%20Brochure%20Request"
+              >Download NXT Brochure</a
+            >
+          </nav>
+          <nav class="footer-pages" aria-label="Company links">
+            <a href="#about">About Us</a><a href="#contact">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-middle">
+          <div class="footer-brand">
+            <a
+              class="wordmark footer-logo"
+              href="#home"
+              aria-label="LEDwell home"
+            >
+              <img
+                src="assets/ledwell-logo.webp"
+                alt="LEDwell"
+                class="brand-logo"
+              />
+            </a>
+            <div class="footer-social">
+              <a
+                href="https://www.facebook.com/"
+                aria-label="Facebook"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0a12 12 0 0 0-2 23.83v-8.3H7v-3.5h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.23 2.7.23v3h-1.5c-1.5 0-2 .93-2 1.9V12h3.3l-.53 3.5h-2.77v8.33A12 12 0 0 0 12 0Z"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.instagram.com/"
+                aria-label="Instagram"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.3"
+                >
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4.5" />
+                  <circle
+                    cx="18"
+                    cy="6"
+                    r="1"
+                    fill="currentColor"
+                    stroke="none"
+                  /></svg
+              ></a>
+              <a
+                href="https://www.linkedin.com/"
+                aria-label="LinkedIn"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M22 0H2C.9 0 0 .9 0 2v20c0 1.1.9 2 2 2h20c1.1 0 2-.9 2-2V2c0-1.1-.9-2-2-2ZM7 20H3.5V9H7ZM5.25 7.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4ZM20.5 20H17v-5.5c0-3.2-3.5-3-3.5 0V20H10V9h3.5v1.5c1.6-2.8 7-3 7 3.2Z"
+                  /></svg
+              ></a>
+            </div>
+          </div>
+          <address class="footer-contact">
+            write an e-mail to<br /><a href="mailto:info@ledwell.in"
+              >info@ledwell.in</a
+            ><br />if you need more information
+          </address>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            <span class="copyright-symbol">©</span> 2023 LEDwell Lighting
+            Solutions . All Rights Reserved.
+          </p>
+          <p>
+            Designed and Developed by Brimbus with
+            <span class="footer-heart" aria-label="love">♥</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+    <button class="back-top" id="backTop" aria-label="Back to top">⌃</button>
+
+    <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+      <div class="menu-panel">
+        <div class="menu-head">
+          <button class="menu-close" id="menuClose" aria-label="Close menu">
+            ×</button
+          ><a class="wordmark" href="#home">
+            <img
+              src="assets/ledwell-logo.webp"
+              alt="LEDwell"
+              class="brand-logo"
+            />
+          </a>
+        </div>
+        <div class="menu-content">
+          <div class="menu-main">
+            <button
+              class="menu-heading"
+              id="productsToggle"
+              aria-expanded="false"
+            >
+              PRODUCTS <span class="chevron">⌄</span>
+            </button>
+            <div class="product-links" id="productLinks">
+              <a href="#collections">– COB LIGHT</a
+              ><a href="#collections">– GENERAL LIGHTS</a
+              ><a href="#collections">– HANGING LIGHTS</a
+              ><a href="#collections">– OUTDOOR LIGHTS</a
+              ><a href="#collections">– PREMIUM MIRROR LIGHTS</a
+              ><a href="#collections">– PROFILES</a
+              ><a href="#collections">– STRIP LIGHTS & ACCESSORIES</a
+              ><a href="#collections">– SURFACE LIGHTS</a
+              ><a href="#collections">– TRACK LIGHTS</a
+              ><a href="#nxt">– NXT SERIES</a>
+            </div>
+            <a class="menu-heading nxt-heading" href="#nxt">NXT SERIES</a>
+          </div>
+          <nav class="menu-side">
+            <a href="#about">ABOUT US</a><a href="#contact">CONTACT</a
+            ><a href="#collections">LEDWELL SERIES</a
+            ><a href="#nxt">NXT PREMIUM SERIES</a
+            ><a class="email" href="mailto:info@ledwell.in">info@ledwell.in</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
